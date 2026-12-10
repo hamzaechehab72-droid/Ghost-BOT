@@ -1,0 +1,4 @@
+.env
+ghost.db
+__pycache__/
+*.pyc
